@@ -1,2 +1,0 @@
-# CAPLearning
-CAP Learning 
